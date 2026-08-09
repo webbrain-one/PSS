@@ -1,3 +1,5 @@
+
+
 # PSS: Personalized Image Semantic Segmentation
 
 
@@ -34,7 +36,7 @@ $ pip install -e <root_dir>  # install advent
 
 Make a new directory to put datasets and results:
 ```bash
-makedir ./data
+mkdir ./data
 ```
 
 #### Dataset
